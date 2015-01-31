@@ -1,6 +1,6 @@
 Plan:
 
-### Part 1. ["Initial stage"]
+### Part 1. "Initial stage"
 - [**Project prototype**](../issues/1)
 - [**Game menu**](../issues/4)
 - [**Map format + parser**](../issues/5)
